@@ -1,0 +1,194 @@
+/* =======================
+   GLOBAL DESIGN SYSTEM
+   (FOR ENTIRE PERMIT SYSTEM)
+======================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* RESET */
+*{
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Inter', sans-serif;
+    background:#f4f6f9;
+    color:#212529;
+    font-size:14px;
+}
+
+/* HEADINGS */
+h1,h2,h3,h4,h5{
+    font-weight:600;
+    color:#212529;
+}
+
+h4{
+    font-size:20px;
+}
+
+/* TEXT */
+p, td, th, label{
+    font-size:14px;
+}
+
+small, .form-text{
+    font-size:12px;
+    color:#6c757d;
+}
+
+/* CARDS */
+.card{
+    border-radius:18px;
+    border:none;
+}
+
+/* BUTTONS */
+.btn{
+    font-size:14px;
+    border-radius:12px;
+    padding:10px 16px;
+}
+
+.btn-primary{
+    background:#0d6efd;
+    border:none;
+}
+
+.btn-success{
+    background:#198754;
+    border:none;
+}
+
+.btn-danger{
+    background:#dc3545;
+    border:none;
+}
+
+/* FORMS */
+.form-control,
+.form-select{
+    border-radius:12px;
+    font-size:14px;
+    padding:12px;
+}
+
+.form-control-lg,
+.form-select-lg{
+    padding:14px;
+    font-size:15px;
+}
+
+/* TABLES */
+.table th{
+    background:#f8f9fa;
+    font-weight:500;
+}
+
+/* BADGES */
+.badge{
+    font-size:13px;
+    padding:6px 12px;
+    border-radius:20px;
+}
+
+/* INFO BOX */
+.info-box{
+    background:#e7f8ff;
+    border-left:4px solid #0dcaf0;
+    border-radius:12px;
+    font-size:14px;
+    padding:12px;
+}
+
+/* ALERTS */
+.alert{
+    border-radius:12px;
+    font-size:14px;
+}
+
+
+/* ===== FULLCALENDAR UI FIX ===== */
+
+.fc {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.fc-toolbar-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.fc-button {
+    background: #0d6efd !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 6px 12px !important;
+}
+
+.fc-button:hover {
+    background: #0b5ed7 !important;
+}
+
+.fc-daygrid-day {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fc-daygrid-day-frame {
+    padding: 6px;
+}
+
+.fc-daygrid-day-number {
+    color: #212529 !important;
+    font-weight: 500;
+    text-decoration: none !important;
+}
+
+/* AVAILABLE DATE */
+.fc-day.available {
+    background: #e9f7ef;
+    border: 1px solid #198754;
+}
+
+/* CLOSED / HOLIDAY */
+.fc-day.closed {
+    background: #fdecea;
+    border: 1px solid #dc3545;
+}
+
+/* TODAY */
+.fc-day-today {
+    background: #e7f1ff !important;
+    border: 1px solid #0d6efd;
+}
+
+/* DISABLED LOOK */
+.fc-day-disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+
+.fc-day.available {
+    background:#7cb342 !important; /* same green sa picture */
+    color:#fff;
+    font-weight:600;
+}
+
+.fc-day.closed {
+    background:#f44336 !important;
+    color:#fff;
+    opacity:0.6;
+}
+
+.fc-day {
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.fc-day:hover {
+    transform: scale(1.02);
+}
